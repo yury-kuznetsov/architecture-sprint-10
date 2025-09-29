@@ -1,0 +1,57 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram id="dfd2" name="DFD-02-Payments-and-Accounting">
+    <mxGraphModel dx="1776" dy="987" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YR-Fl5zFLaclNTJwccem-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="YR-Fl5zFLaclNTJwccem-1" target="YR-Fl5zFLaclNTJwccem-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-7" value="Оплата, реквизиты чека" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="YR-Fl5zFLaclNTJwccem-6" vertex="1" connectable="0">
+          <mxGeometry x="-0.2667" y="4" relative="1" as="geometry">
+            <mxPoint x="23" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-1" value="Пациент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="50" y="160" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-4" value="Печать чека" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" parent="1" source="YR-Fl5zFLaclNTJwccem-2" target="YR-Fl5zFLaclNTJwccem-3" edge="1">
+          <mxGeometry y="10" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" parent="1" source="YR-Fl5zFLaclNTJwccem-2" target="YR-Fl5zFLaclNTJwccem-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-10" value="Дублирование в excel" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="YR-Fl5zFLaclNTJwccem-9" vertex="1" connectable="0">
+          <mxGeometry y="4" relative="1" as="geometry">
+            <mxPoint x="25" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="YR-Fl5zFLaclNTJwccem-2" target="YR-Fl5zFLaclNTJwccem-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-13" value="Проводка платежа" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="YR-Fl5zFLaclNTJwccem-12" vertex="1" connectable="0">
+          <mxGeometry x="-0.425" y="3" relative="1" as="geometry">
+            <mxPoint x="34" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-2" value="Прием оплаты" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="280" y="160" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-3" value="ККМ" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="640" y="40" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-8" value="Платежи (excel)" style="shape=datastore;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="640" y="280" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-11" value="1С Бухгалтерия" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="640" y="160" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YR-Fl5zFLaclNTJwccem-14" value="&lt;b&gt;Риски&lt;/b&gt;:&lt;div&gt;- двойной учет;&lt;/div&gt;&lt;div&gt;- доступ к файлам без ограничений;&lt;/div&gt;&lt;div&gt;- отсутствие аудита;&lt;/div&gt;&lt;div&gt;- хранение ПД в excel-е.&lt;/div&gt;" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;align=left;spacingLeft=10;" parent="1" vertex="1">
+          <mxGeometry x="40" y="280" width="360" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

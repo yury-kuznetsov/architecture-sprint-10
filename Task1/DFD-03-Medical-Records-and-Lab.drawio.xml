@@ -1,0 +1,71 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Страница — 1" id="hnFC2ndqy66z_NobQE6t">
+    <mxGraphModel dx="1776" dy="987" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_RaIwGMVtYYT0-iOqIya-3" target="_RaIwGMVtYYT0-iOqIya-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-2" value="Заполнение медкарты" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="_RaIwGMVtYYT0-iOqIya-1">
+          <mxGeometry x="0.0931" y="3" relative="1" as="geometry">
+            <mxPoint x="-4" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-3" value="Мед. специалист" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="200" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="_RaIwGMVtYYT0-iOqIya-10" target="_RaIwGMVtYYT0-iOqIya-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-5" value="Скан. заключений, назначения" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="_RaIwGMVtYYT0-iOqIya-4">
+          <mxGeometry x="0.1747" y="1" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="_RaIwGMVtYYT0-iOqIya-10" target="_RaIwGMVtYYT0-iOqIya-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-7" value="Реест направлений и результатов" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="_RaIwGMVtYYT0-iOqIya-6">
+          <mxGeometry x="0.1049" y="-2" relative="1" as="geometry">
+            <mxPoint x="2" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_RaIwGMVtYYT0-iOqIya-10" target="_RaIwGMVtYYT0-iOqIya-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-9" value="Направления, ПД пациента" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="_RaIwGMVtYYT0-iOqIya-8">
+          <mxGeometry x="-0.0856" y="1" relative="1" as="geometry">
+            <mxPoint x="-1" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-10" value="Ведение медкарты" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="200" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-11" value="Медкарты (сканы фоток)" style="shape=datastore;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="60" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-12" value="Журнал анализов (excel)" style="shape=datastore;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="340" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_RaIwGMVtYYT0-iOqIya-15" target="_RaIwGMVtYYT0-iOqIya-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-14" value="Результаты анализов&lt;div&gt;(сканы, файлы)&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="_RaIwGMVtYYT0-iOqIya-13">
+          <mxGeometry x="0.0333" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-15" value="Передача направления и получение результатов" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="200" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-16" value="Лаборатория" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="340" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_RaIwGMVtYYT0-iOqIya-17" value="&lt;b&gt;Риски&lt;/b&gt;:&lt;div&gt;- пересылка ПД без шифрования;&lt;/div&gt;&lt;div&gt;- хранение в сканах без контроля доступа;&lt;/div&gt;&lt;div&gt;- отсутствие маркировки чувствительных данных.&lt;/div&gt;" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="560" y="60" width="360" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

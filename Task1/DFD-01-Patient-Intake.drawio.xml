@@ -1,0 +1,55 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram id="dfd1" name="DFD-01-Patient-Intake">
+    <mxGraphModel dx="1776" dy="987" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="GIj8XyFmQMQ7cupkdlWZ-2" target="GIj8XyFmQMQ7cupkdlWZ-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-2" value="Пациент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="60" y="80" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="GIj8XyFmQMQ7cupkdlWZ-3" target="GIj8XyFmQMQ7cupkdlWZ-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" parent="1" source="GIj8XyFmQMQ7cupkdlWZ-3" target="GIj8XyFmQMQ7cupkdlWZ-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" parent="1" source="GIj8XyFmQMQ7cupkdlWZ-3" target="GIj8XyFmQMQ7cupkdlWZ-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-3" value="Прием на ресепшене" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="80" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-5" value="Персональные данные и согласия" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="100" y="78" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-6" value="Внутренняя почта" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="200" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-8" value="Уведомления врачу и пачиенту" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="220" y="160" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-9" value="Журналы записей (excel/общая папка)" style="shape=datastore;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="640" y="30" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-10" value="Мед-картотека (сканы фоток)" style="shape=datastore;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="640" y="130" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-13" value="Записи на прием" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="490" y="30" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-14" value="Скан договора, медкарты" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="470" y="160" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-15" value="PII: ФИО, ДР, телефон, email, адреса" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;align=left;spacingLeft=10;" parent="1" vertex="1">
+          <mxGeometry x="40" y="280" width="400" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="GIj8XyFmQMQ7cupkdlWZ-16" value="&lt;b&gt;Риски&lt;/b&gt;:&amp;nbsp;&lt;div&gt;- отсутствует контроль доступа на уровне записей;&lt;div&gt;- нет аудита;&lt;/div&gt;&lt;div&gt;- пересылка ПД по почте&lt;/div&gt;&lt;/div&gt;" style="shape=note;strokeWidth=2;fontSize=14;size=20;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#666600;align=left;perimeterSpacing=0;spacingLeft=10;" parent="1" vertex="1">
+          <mxGeometry x="520" y="280" width="400" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
